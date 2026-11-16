@@ -1,0 +1,14 @@
+# local environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# large or noisy outputs (summaries, plots and metadata under results/relative_distance are kept)
+results/relative_distance/*/*/dumps/
+results/data_results/
+*.log
+
+# local scratch
+Claude outputs/

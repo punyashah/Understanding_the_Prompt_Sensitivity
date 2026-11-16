@@ -1,0 +1,17 @@
+{
+  "model": "gpt2",
+  "dataset": "ARC_Challenge",
+  "device": "cuda",
+  "dtype": "torch.float32",
+  "num_hidden_state_entries": 13,
+  "hidden_dim": 768,
+  "note_layer_index": "index 0 = embedding output; last index = output of final block (post final norm in most HF architectures)",
+  "note_token_position": "last token of the prompt prefix (answer token removed), i.e. the position that predicts the answer",
+  "pair_convention": "paper: for i<j in template order, delta = h_i - h_j, grad taken from i",
+  "example_last_tokens": {
+    "25": ":",
+    "364": "ers",
+    "13": "."
+  },
+  "max_questions": 200
+}

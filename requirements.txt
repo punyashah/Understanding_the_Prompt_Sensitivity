@@ -1,0 +1,7 @@
+torch
+transformers
+huggingface_hub
+numpy
+pandas
+tqdm
+matplotlib
